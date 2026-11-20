@@ -5,7 +5,7 @@ permalink: /excluir-conta/
 
 # Excluir sua conta do SurgiFlow
 
-**SurgiFlow** — desenvolvido por Victor Lima LTDA
+**SurgiFlow** — um produto da Victor Lima LTDA
 
 ## Pelo aplicativo (imediato)
 

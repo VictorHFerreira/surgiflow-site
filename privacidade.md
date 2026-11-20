@@ -5,9 +5,9 @@ permalink: /privacidade/
 
 # Política de Privacidade — SurgiFlow
 
-**Última atualização:** 13 de novembro de 2026
+**Última atualização:** 20 de novembro de 2026
 
-Esta Política de Privacidade explica como o aplicativo **SurgiFlow** ("Aplicativo") trata dados pessoais. O Aplicativo é desenvolvido e mantido por **Victor Lima LTDA**, CNPJ 58.641.709/0001-56, ("nós").
+Esta Política de Privacidade explica como o aplicativo **SurgiFlow** ("Aplicativo") trata dados pessoais. O SurgiFlow é um produto da **Victor Lima LTDA**, CNPJ 58.641.709/0001-56 ("nós"), que desenvolve, mantém e opera o Aplicativo e a infraestrutura em que ele funciona.
 
 O SurgiFlow é uma ferramenta de uso profissional, oferecida a empresas do setor de dispositivos médicos ("Empresa Cliente") para que seus colaboradores e representantes registrem relatórios de casos cirúrgicos. O acesso só é possível com uma conta criada pela Empresa Cliente.
 
@@ -97,5 +97,6 @@ Podemos atualizar esta política. A versão vigente estará sempre disponível n
 
 ## 12. Contato
 
-Victor Lima LTDA
+Victor Lima LTDA (empresa responsável pelo SurgiFlow)
+CNPJ 58.641.709/0001-56
 E-mail: victorlimaltda@gmail.com
